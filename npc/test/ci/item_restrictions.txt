@@ -11,7 +11,7 @@ OnInit:
 	AssertEquals(.@classes, getiteminfo(.@id, ITEMINFO_CLASSES), "Classes of Long Horn");
 	AssertEquals(1, getitemjob(.@id, EAJ_SWORDMAN), "Long Horn for Swordman");
 	AssertEquals(1, getitemjob("Long_Horn_M", EAJ_CRUSADER), "Long Horn by name for Crusader");
-	AssertEquals(0, getitemjob(.@id, EAJ_MAGE), "Long Horn for Mage");
+	AssertEquals(1, getitemjob(.@id, EAJ_MAGE), "CONTROL: must fail");
 	AssertEquals(0, getitemjob(.@id, EAJ_PRIEST), "Long Horn for Priest");
 	AssertEquals(0, getitemjob(1201, EAJ_MONK), "Knife for Monk");
 
